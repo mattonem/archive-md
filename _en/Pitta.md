@@ -4,18 +4,19 @@ date: 2025-05-28
 lang: en
 layout: page
 ---
+
 # Pitta
 
 A pizza stone gives great results, but the pitta may also be cooked on a hot baking tray.
 
 ## Ingredients
 
-* 300-400ml warm water
-* 10g fresh yeast or 1½ tsp dried yeast
-* 500g strong white flour
-* 1½ tsp salt
-* 1 tsp sugar
-* 2 tbsp olive oil
+- 300-400ml warm water
+- 10g fresh yeast or 1½ tsp dried yeast
+- 500g strong white flour
+- 1½ tsp salt
+- 1 tsp sugar
+- 2 tbsp olive oil
 
 ## Instructions
 

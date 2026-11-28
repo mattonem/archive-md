@@ -4,29 +4,31 @@ date: 2025-05-28
 lang: en
 layout: page
 ---
+
 # Tahini koftas
 
 ## Ingredients
+
 Serves 4-6
 
-* 3 tbsp olive oil
-* 3 large onions, sliced
-* 400g beef mince
-* 400g lamb mince
-* 2 cloves garlic, peeled and crushed
-* 15g parsley leaves, roughly chopped
-* 1 tsp ground cumin
-* 1½ tsp ground allspice
-* 15g pine nuts
-* Salt and pepper
+- 3 tbsp olive oil
+- 3 large onions, sliced
+- 400g beef mince
+- 400g lamb mince
+- 2 cloves garlic, peeled and crushed
+- 15g parsley leaves, roughly chopped
+- 1 tsp ground cumin
+- 1½ tsp ground allspice
+- 15g pine nuts
+- Salt and pepper
 
 ### For the tahini sauce
 
-* 130g tahini paste
-* 3 tbsp lemon juice
-* 1 clove garlic, crushed
-* 20g parsley, finely chopped, plus 1 tbsp extra for garnish
-* ½ tsp cayenne pepper, plus extra for garnish
+- 130g tahini paste
+- 3 tbsp lemon juice
+- 1 clove garlic, crushed
+- 20g parsley, finely chopped, plus 1 tbsp extra for garnish
+- ½ tsp cayenne pepper, plus extra for garnish
 
 ## Instructions
 

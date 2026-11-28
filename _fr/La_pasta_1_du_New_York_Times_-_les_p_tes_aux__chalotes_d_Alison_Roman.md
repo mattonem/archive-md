@@ -4,6 +4,7 @@ date: 2025-05-28
 lang: fr
 layout: page
 ---
+
 # La pasta 1 du New York Times - les pâtes aux échalotes d'Alison Roman
 
 Temps de préparation : 10 min
@@ -16,14 +17,14 @@ Alison Roman partage sa recette culte des pâtes aux échalotes caramélisées, 
 
 Pour 4 personnes
 
--   400g de pâtes fraiches
--   6 grosses échalotes (ou 12 petites)
--   5 gousses d'ail
--   1 boîte de filets d'anchois égoutée
--   170g de concentré de tomates
--   60 mL d'huile d'olive
--   1 c. à café de piment en poudre
--   Persil
+- 400g de pâtes fraiches
+- 6 grosses échalotes (ou 12 petites)
+- 5 gousses d'ail
+- 1 boîte de filets d'anchois égoutée
+- 170g de concentré de tomates
+- 60 mL d'huile d'olive
+- 1 c. à café de piment en poudre
+- Persil
 
 ## Préparation
 

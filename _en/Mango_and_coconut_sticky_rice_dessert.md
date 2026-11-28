@@ -4,22 +4,21 @@ date: 2025-05-28
 lang: en
 layout: page
 ---
-# Mango and coconut sticky rice dessert
 
-![](https://www.asiamarket.ie/media/.renditions/wysiwyg/blog/mango-rice.jpg)
+# Mango and coconut sticky rice dessert
 
 Serves 2-4
 
 ## Ingredients
 
-- [200 g white glutinous rice](https://www.asiamarket.ie/rice-flour-noodle/rice/glutinous-rice.html)
-- [250 ml coconut milk](https://www.asiamarket.ie/condiments-sauce/condiments/coconut-milk-cream.html)
+- 200 g white glutinous rice
+- 250 ml coconut milk
 - 3 Tbsp of sugar
 - ½ tsp of salt
 - 2 fresh yellow mangoes (cut and diced)
-- [50 g mung beans](https://www.asiamarket.ie/east-end-moong-whole-beans-mung-beans-500g.html) (sold as East End brand moong dal washed - split mung bean huskless)
+- 50 g mung beans (sold as East End brand moong dal washed - split mung bean huskless)
 
-## Method
+## Instructions
 
 1. Rinse and wash the glutinous rice a few times, so that the water runs clear.
 

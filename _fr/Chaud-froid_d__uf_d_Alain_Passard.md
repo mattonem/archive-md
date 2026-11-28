@@ -4,6 +4,7 @@ date: 2025-05-28
 lang: fr
 layout: page
 ---
+
 # Chaud-froid d'œuf d’Alain Passard
 
 Temps de préparation : 20 min
@@ -14,11 +15,11 @@ Temps de préparation : 20 min
 
 Pour 4 personnes
 
--   4 œufs
--   4 c. à café de sirop d'érable
--   10 cl de crème fleurette
--   2 pincées de mélange quatre-épices
--   2 c. à café de vinaigre de Xérès
+- 4 œufs
+- 4 c. à café de sirop d'érable
+- 10 cl de crème fleurette
+- 2 pincées de mélange quatre-épices
+- 2 c. à café de vinaigre de Xérès
 
 ## Préparation
 

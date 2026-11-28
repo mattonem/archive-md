@@ -4,6 +4,7 @@ date: 2025-05-28
 lang: fr
 layout: page
 ---
+
 # Popovers, les petits pains volcaniques
 
 Temps de préparation : 5 min
@@ -16,11 +17,11 @@ Le duo mère-fille préféré d’insta a encore frappé avec des Popovers maiso
 
 Pour 6 personnes
 
--   120 g de farine tout-usage
--   1/2 cuillère à café de sel
--   2 œufs
--   240 ml de lait entier
--   1 cuillère à soupe de beurre fondu (refroidi)
+- 120 g de farine tout-usage
+- 1/2 cuillère à café de sel
+- 2 œufs
+- 240 ml de lait entier
+- 1 cuillère à soupe de beurre fondu (refroidi)
 
 ## Préparation
 

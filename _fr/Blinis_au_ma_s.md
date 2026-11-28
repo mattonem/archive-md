@@ -4,6 +4,7 @@ date: 2025-05-28
 lang: fr
 layout: page
 ---
+
 # Blinis au maïs
 
 Temps de préparation : 5 min
@@ -14,13 +15,13 @@ Cette recette est à la fois originale avec le petit goût sucré du maïs qui f
 
 Pour 2 personnes
 
--   2 canettes de maïs
--   2 œufs
--   50ml de lait
--   Levure
--   3 à 5 cuillères de farine
--   Fromage frais
--   Saumon fumé
+- 2 canettes de maïs
+- 2 œufs
+- 50ml de lait
+- Levure
+- 3 à 5 cuillères de farine
+- Fromage frais
+- Saumon fumé
 
 ## Préparation
 

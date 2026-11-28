@@ -7,7 +7,6 @@ layout: page
 
 # Glace au café
 
-
 ## Ingrédients
 
 - 110 g de sucre

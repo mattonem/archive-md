@@ -4,6 +4,7 @@ date: 2025-05-28
 lang: fr
 layout: page
 ---
+
 # Le plat veggie magique
 
 Temps de préparation : 15 min
@@ -16,17 +17,17 @@ De quoi a-t-on envie en ce moment ? De chaleur, de réconfort et, surtout, de po
 
 Pour 4 personnes
 
--   1 brocoli
--   1 grappe de tomates cerises
--   200 g de féta
--   1 petit oignon rouge
--   1 citron
--   3 c. à soupe d’huile d’olive
--   1 c. à café de cumin
--   25 g de basilic ou de coriandre (optionnel)
--   Gros sel
--   Poivre fin (rouge dans l'idéal)
--   Riz ou Orzo (pour l'accompagnement : optionnel)
+- 1 brocoli
+- 1 grappe de tomates cerises
+- 200 g de féta
+- 1 petit oignon rouge
+- 1 citron
+- 3 c. à soupe d’huile d’olive
+- 1 c. à café de cumin
+- 25 g de basilic ou de coriandre (optionnel)
+- Gros sel
+- Poivre fin (rouge dans l'idéal)
+- Riz ou Orzo (pour l'accompagnement : optionnel)
 
 ## Préparation
 

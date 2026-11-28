@@ -4,6 +4,7 @@ date: 2025-05-28
 lang: fr
 layout: page
 ---
+
 # Cheese naan à la vache qui rit
 
 Temps de préparation : 15 min
@@ -14,17 +15,17 @@ Temps de cuisson : 10 min
 
 Pour 4 personnes
 
--   10 vache qui rit
--   3 verres de farine
--   1 yaourt nature
--   2 cuillères à soupe de lait en poudre demi-écrémé
--   2 cuillères à soupe de sucre en poudre
--   1 cuillère à soupe de levure boulangère sèche
--   ¼ de verre d’eau
--   ½ cuillère à café de sel
--   Huile de tournesol
--   Beurre
--   Persil
+- 10 vache qui rit
+- 3 verres de farine
+- 1 yaourt nature
+- 2 cuillères à soupe de lait en poudre demi-écrémé
+- 2 cuillères à soupe de sucre en poudre
+- 1 cuillère à soupe de levure boulangère sèche
+- ¼ de verre d’eau
+- ½ cuillère à café de sel
+- Huile de tournesol
+- Beurre
+- Persil
 
 ## Préparation
 

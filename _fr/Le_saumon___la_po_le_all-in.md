@@ -4,6 +4,7 @@ date: 2025-05-28
 lang: fr
 layout: page
 ---
+
 # Le saumon à la poêle all-in
 
 Temps de préparation : 15 min
@@ -14,20 +15,20 @@ Au cœur de cette sublime recette de saumon à la poêle, la pièce maîtresse e
 
 Pour 2 personnes
 
--   2 filets de saumon
--   1 boite de haricots blancs
--   basilic frais (optionnel, en saison)
--   tomates cerises (optionnel, en saison)
--   8 tomates séchées, hachées
--   1 échalote, hachée
--   2 gousses d’ail, hachées
--   2 belles poignées de pousses d’épinards
--   3 c.à.s de crème fraîche
--   2 c.à.c de paprika
--   1 verre de bouillon de légumes
--   le zeste d’un citron
--   parmesan râpé
--   sel, poivre
+- 2 filets de saumon
+- 1 boite de haricots blancs
+- basilic frais (optionnel, en saison)
+- tomates cerises (optionnel, en saison)
+- 8 tomates séchées, hachées
+- 1 échalote, hachée
+- 2 gousses d’ail, hachées
+- 2 belles poignées de pousses d’épinards
+- 3 c.à.s de crème fraîche
+- 2 c.à.c de paprika
+- 1 verre de bouillon de légumes
+- le zeste d’un citron
+- parmesan râpé
+- sel, poivre
 
 ## Préparation
 

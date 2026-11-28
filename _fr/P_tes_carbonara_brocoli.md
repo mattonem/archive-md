@@ -4,6 +4,7 @@ date: 2025-05-28
 lang: fr
 layout: page
 ---
+
 # Pâtes carbonara brocoli
 
 Temps de préparation : 5 min
@@ -16,12 +17,12 @@ Un brocoli dans une recette de pâte carbo ? Et oui, aujourd’hui on allie l’
 
 Pour 3 personnes
 
--   1 brocoli
--   Parmesan râpé (autant que vous voulez)
--   1 verre de lait
--   1 gousse d’ail
--   10 tranches fines de speck
--   300gr de pâtes
+- 1 brocoli
+- Parmesan râpé (autant que vous voulez)
+- 1 verre de lait
+- 1 gousse d’ail
+- 10 tranches fines de speck
+- 300gr de pâtes
 
 ## Préparation
 

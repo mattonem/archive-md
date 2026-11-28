@@ -4,7 +4,8 @@ date: 2025-05-28
 lang: fr
 layout: page
 ---
-# Saumon à la moutarde
+
+# Saumon à la moutarde
 
 Temps de préparation : 10 min
 
@@ -16,9 +17,9 @@ Cette recette bat tous les records de reviews du New York Times Cooking. Pourquo
 
 Pour 4 personnes
 
--   4 filets de saumon (150 à 180g chacun)
--   2 c. à soupe de moutarde de Dijon
--   2 c. à soupe de sucre roux
+- 4 filets de saumon (150 à 180g chacun)
+- 2 c. à soupe de moutarde de Dijon
+- 2 c. à soupe de sucre roux
 
 ## Préparation
 
@@ -30,5 +31,5 @@ Pour 4 personnes
 4.  Disposez-les, **peau vers le bas**, sur une plaque recouverte de papier aluminium légèrement huilé.
 5.  **Badigeonnez généreusement** les filets avec le glaçage sucré-épicé.
 6.  **Enfournez** dans la partie haute du four pendant **12 minutes**, jusqu’à ce que le saumon soit juste cuit.
-    
+
 7.  **Servez chaud.**

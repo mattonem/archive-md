@@ -1,20 +1,25 @@
-# Ravioles de courgettes 
+---
+title: "Ravioles de courgettes"
+lang: fr
+layout: page
+---
 
+# Ravioles de courgettes
 
 ## Ingrédients
 
 Pour **2 personnes**
 
--   2 **courgettes**(si possible bio)
--   1 pot de **ricotta**
--   80 g de **truite fumée**
--   1 gousse d’**ail**
--   **Huile d’olive**
--   **Sel** et **poivre du moulin**
--   **Jus de citron**
--   **Parmesanrâpé**
+- 2 **courgettes**(si possible bio)
+- 1 pot de **ricotta**
+- 80 g de **truite fumée**
+- 1 gousse d’**ail**
+- **Huile d’olive**
+- **Sel** et **poivre du moulin**
+- **Jus de citron**
+- **Parmesanrâpé**
 
-# Préparation
+## Préparation
 
 1. Lavez et séchez les courgettes. 
 2. Prélevez, à l'aide d'un **économe** ou d'une **mandoline**, environ **16 grandes et larges lamelles**. Détaillez le reste des courgettes en **julienne fine**. 

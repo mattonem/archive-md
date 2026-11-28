@@ -4,6 +4,7 @@ date: 2025-05-28
 lang: fr
 layout: page
 ---
+
 # Gratin de chou-fleur de Big Mamma
 
 Temps de préparation : 20 min
@@ -16,14 +17,14 @@ Une recette de gratin de chou-fleur ou plutôt un véritable câlin en gratin. A
 
 Pour 6 personnes
 
--   2 têtes de chou-fleur
--   100 g de parmesan
--   70 g de beurre
--   70 g de farine
--   1 L de lait entier
--   1 bouchon de vinaigre blanc
--   1 pincée de noix de muscade râpée
--   50 cl de crème fraîche liquide
+- 2 têtes de chou-fleur
+- 100 g de parmesan
+- 70 g de beurre
+- 70 g de farine
+- 1 L de lait entier
+- 1 bouchon de vinaigre blanc
+- 1 pincée de noix de muscade râpée
+- 50 cl de crème fraîche liquide
 
 ## Préparation
 

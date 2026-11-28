@@ -4,25 +4,27 @@ date: 2025-05-28
 lang: en
 layout: page
 ---
+
 # Mixed mushrooms and pearl barley with dried chilli, feta and fresh coriander
 
 ## Ingredients
+
 Serves 4
 
 A range of different mushrooms can be used in this dish.
 
-* 200g portobello mushrooms, sliced
-* 200g button mushrooms, sliced
-* ½ tsp dried chilli
-* ⅓ tsp cumin powder
-* 2 small cloves garlic, crushed
-* 1 small onion
-* 40g feta cheese
-* 1 large handful of fresh coriander
-* 1 lemon, zest and juice
-* 15g butter
-* Sunflower or rapeseed oil
-* 40g pearl barley
+- 200g portobello mushrooms, sliced
+- 200g button mushrooms, sliced
+- ½ tsp dried chilli
+- ⅓ tsp cumin powder
+- 2 small cloves garlic, crushed
+- 1 small onion
+- 40g feta cheese
+- 1 large handful of fresh coriander
+- 1 lemon, zest and juice
+- 15g butter
+- Sunflower or rapeseed oil
+- 40g pearl barley
 
 ## Instructions
 

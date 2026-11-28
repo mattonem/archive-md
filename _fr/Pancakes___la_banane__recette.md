@@ -4,17 +4,18 @@ date: 2025-05-28
 lang: fr
 layout: page
 ---
+
 # Pancakes à la banane, recette
 
-## Les ingrédients
+## Ingrédients
 
 Pour 8 pancakes environ :
 
--   2 bananes bien mûres
--   125 g de farine
--   10 cl de lait végétal au choix (amande, riz, soja…)
--   1 càc rase de levure chimique
--   1 càc d’huile végétale
+- 2 bananes bien mûres
+- 125 g de farine
+- 10 cl de lait végétal au choix (amande, riz, soja…)
+- 1 càc rase de levure chimique
+- 1 càc d’huile végétale
 
 ## Préparation
 

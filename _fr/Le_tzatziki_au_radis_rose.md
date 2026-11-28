@@ -4,6 +4,7 @@ date: 2025-05-28
 lang: fr
 layout: page
 ---
+
 # Le tzatziki au radis rose
 
 Temps de préparation : 10 min
@@ -14,13 +15,13 @@ Du rose, une touche de vert, un soupçon de jaune, mais surtout beaucoup de gout
 
 Pour 3 personnes
 
--   250 g de yaourt grec
--   1 concombre, râpé et essoré
--   1 radis rose de chine (les gros), râpé (ou une botte de petis)
--   2 gousses d’ail, râpées
--   une poignée d’aneth
--   le jus d’un demi citron
--   huile d’olive
+- 250 g de yaourt grec
+- 1 concombre, râpé et essoré
+- 1 radis rose de chine (les gros), râpé (ou une botte de petis)
+- 2 gousses d’ail, râpées
+- une poignée d’aneth
+- le jus d’un demi citron
+- huile d’olive
 
 ## Préparation
 

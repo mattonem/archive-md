@@ -4,6 +4,7 @@ date: 2025-05-28
 lang: fr
 layout: page
 ---
+
 # Tarte à la poire
 
 Temps de préparation : 20 min
@@ -16,14 +17,14 @@ Ces tartelettes ont un charme fou. Grâce à leur mini-format et leur goût plus
 
 Pour 6 personnes
 
--   1 rouleau de pâte feuilletée rectangulaire
--   3 poires
--   200 g de sucre
--   1 gousse de vanille (facultatif)
--   Zeste d’1 citron
--   40 g de noix
--   1 cuillère à soupe de miel
--   1 cuillère à café de cannelle en poudre
+- 1 rouleau de pâte feuilletée rectangulaire
+- 3 poires
+- 200 g de sucre
+- 1 gousse de vanille (facultatif)
+- Zeste d’1 citron
+- 40 g de noix
+- 1 cuillère à soupe de miel
+- 1 cuillère à café de cannelle en poudre
 
 ## Préparation
 

@@ -4,7 +4,8 @@ date: 2025-05-28
 lang: fr
 layout: page
 ---
-![Moelleux citron 2](https://recettes.belly-media.com/wp-content/uploads/elementor/thumbs/Moelleux-citron-2-ra53ukc48igjhoondzwvqou35xsvhmbbkrliqxoq9e.jpg "Moelleux citron 2")
+
+# Moelleux au citron fondant
 
 ### Temps de préparation
 
@@ -12,7 +13,7 @@ layout: page
 
 Mangez ce dessert au petit-déjeuner. Même à l’apéro si vous voulez. On se sert directement dans le plat, à la cuillère, pour aller chercher le fondant du centre. On a essayé de vous épargner l’étape blanc en neige, mais rien à faire : c’est ça qui donne la tension de texture entre la génoise et le moelleux de la crème citronnée. Avec un filet de crème bien froide à la sortie du four, voici la recette du moelleux au citron, soit le meilleur dessert de l’été, qui surprendra toute la tablée.
 
-### Ingrédients
+## Ingrédients
 
 - 3 c. à café de zeste de citron finement râpé
 - 8 cl de jus de citron
@@ -27,7 +28,7 @@ Mangez ce dessert au petit-déjeuner. Même à l’apéro si vous voulez. On se 
 
 - 1 plat à gratin de 16 × 22 cm env.
 
-### Préparation
+## Préparation
 
 1. Préchauffez le four à 180 °C. Beurrez le plat à gratin.
 2. Séparez les blancs des jaunes d’œufs.

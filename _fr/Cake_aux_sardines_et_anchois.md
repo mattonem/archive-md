@@ -4,6 +4,7 @@ date: 2025-06-01
 lang: fr
 layout: page
 ---
+
 # Cake aux sardines et anchois
 
 ## Ingrédients
@@ -27,4 +28,3 @@ layout: page
 3. Incorporation des blancs d’œufs pour un cake moelleux. Montez les blancs d’œufs en neige ferme. Cette étape est cruciale pour apporter légèreté et volume à votre cake. Intégrez-les délicatement à la pâte en effectuant des mouvements lents afin de ne pas casser la structure des blancs montés.
 
 4. La cuisson : à la recherche du parfait équilibre. Versez la préparation dans un moule à cake graissé et enfournez pour environ 40 minutes. Vérifiez la cuisson à l’aide d’un couteau. Si celui-ci ressort sec, votre cake est prêt à être dégusté. Attendez qu’il refroidisse légèrement avant de le démouler et de le découper.
-

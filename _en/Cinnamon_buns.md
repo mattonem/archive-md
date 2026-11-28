@@ -5,60 +5,50 @@ lang: en
 layout: page
 ---
 
-# Apple and Cinnamon Buns
+# Cinnamon buns
 
 **Oven:** 180/200°C or gas 6
 
----
-
-## Ingredients 
+## Ingredients
 
 ### Filling
 
-* 1 tsp ground cinnamon
-* 1 Pink Lady apple, peeled and diced into 1 cm cubes
-* 55 g light brown sugar
-* 45 g melted butter
+- 1 tsp ground cinnamon
+- 1 Pink Lady apple, peeled and diced into 1 cm cubes
+- 55 g light brown sugar
+- 45 g melted butter
 
 > 📝 I used:  
 > 2.4 g ground cinnamon  
 
----
-
 ### For Dough
 
-* 60 g butter, melted and cooled
-* 400 g strong flour
-* 1/4 tsp ground cinnamon
-* 2 tbsp caster sugar
-* 7 g dried yeast or 15 g fresh yeast
-* 250 ml milk
-* Pinch of salt
+- 60 g butter, melted and cooled
+- 400 g strong flour
+- 1/4 tsp ground cinnamon
+- 2 tbsp caster sugar
+- 7 g dried yeast or 15 g fresh yeast
+- 250 ml milk
+- Pinch of salt
 
 > 📝 I used:  
 > 1.2 g ground cinnamon  
 > 28g sugar  
 > 0.5 g of salt  
 
----
-
 ### For Icing
 
-* 60 g icing sugar
-* 30 g cream cheese
-* 1 tbsp maple syrup
-* 1/2 tsp almond extract
-
----
+- 60 g icing sugar
+- 30 g cream cheese
+- 1 tbsp maple syrup
+- 1/2 tsp almond extract
 
 ### For Decoration
 
-* 150 g apple jelly or apricot jam
-* 25 g pecan nuts
+- 150 g apple jelly or apricot jam
+- 25 g pecan nuts
 
----
-
-## Method
+## Instructions
 
 1. **Make the filling** by combining ingredients in a small saucepan and heat gently until butter melts. Cook 4–5 min until apple is soft, then remove from heat and allow to cool to spreadable consistency.
 2. **Make the dough:** Combine flour, spices, sugar, and salt.

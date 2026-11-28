@@ -4,23 +4,24 @@ date: 2025-05-28
 lang: en
 layout: page
 ---
+
 # Belgian waffle
 
 ~6-8 servings
 
 ## Ingredients
 
-* 2 eggs
-* 187 grams milk
-* 10 grams fresh yeast
-* 187 grams beer or sparkling water
-* 225 grams self-rising flour
-* 10 grams vanilla sugar
-* 30 grams sugar
-* 75 grams liquid or melted butter
-* A pinch of salt
+- 2 eggs
+- 187 grams milk
+- 10 grams fresh yeast
+- 187 grams beer or sparkling water
+- 225 grams self-rising flour
+- 10 grams vanilla sugar
+- 30 grams sugar
+- 75 grams liquid or melted butter
+- A pinch of salt
 
-## Step-by-step
+## Instructions
 
 1. Take 2 large mixing bowls and separate the two eggs. Put the egg whites aside for later. You need the yolks for the batter.
 2. Beat the egg yolks with a whisk.
@@ -33,4 +34,3 @@ layout: page
 9. Fold the whipped egg whites into the batter. Mix it very slowly so that as much air as possible remains in the batter.
 10. Great! The batter is ready. Let it rest for about 15 minutes. Meanwhile, turn on the waffle iron.
 11. When the iron is very hot, you can start baking. ~3 minutes. Enjoy!
-

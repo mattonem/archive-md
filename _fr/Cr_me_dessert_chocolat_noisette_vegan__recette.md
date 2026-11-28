@@ -4,16 +4,17 @@ date: 2025-05-28
 lang: fr
 layout: page
 ---
+
 # Crème dessert chocolat noisette vegan, recette
 
-## Les ingrédients
+## Ingrédients
 
 ### Pour 4 verrines
 
--   400 g de tofu soyeux
--   70 g de purée de noisette
--   3 càs de sirop d'érable
--   80 g de chocolat noir
+- 400 g de tofu soyeux
+- 70 g de purée de noisette
+- 3 càs de sirop d'érable
+- 80 g de chocolat noir
 
 ## Préparation
 

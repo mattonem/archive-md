@@ -4,7 +4,8 @@ date: 2025-05-28
 lang: fr
 layout: page
 ---
-# Tarte printanière aux asperges vertes et fromage de chèvre
+
+# Tarte printanière aux asperges vertes et fromage de chèvre
 
 Temps de préparation : 30 min
 
@@ -14,22 +15,22 @@ Temps de cuisson : 30 min
 
 Pour 6 personnes
 
--   225 g d'asperges vertes fines
--   115 g de fromage de chèvre
--   240 g de crème fraîche
--   1 rouleau de pâte feuilletée pur beurre
--   1 œuf
--   1 1/2 c. à s. de feuilles d'estragon
--   1/2 c. à s. de zeste de citron
--   Farine
--   50 g de parmesan en copeaux
--   2 c. à s. de parmesan râpé
--   Noix de muscade
--   1 gousse d'ail
--   Huile d'olive
--   Sel
--   Poivre
--   Piment en poudre (optionnel)
+- 225 g d'asperges vertes fines
+- 115 g de fromage de chèvre
+- 240 g de crème fraîche
+- 1 rouleau de pâte feuilletée pur beurre
+- 1 œuf
+- 1 1/2 c. à s. de feuilles d'estragon
+- 1/2 c. à s. de zeste de citron
+- Farine
+- 50 g de parmesan en copeaux
+- 2 c. à s. de parmesan râpé
+- Noix de muscade
+- 1 gousse d'ail
+- Huile d'olive
+- Sel
+- Poivre
+- Piment en poudre (optionnel)
 
 ## Préparation
 

@@ -1,23 +1,26 @@
 ---
-title: "Golden soupe champignon, orzo, miso d’Alison Roman - Belly"
-url: "https://recettes.belly-media.com/recettes/golden-soupe-champignon-orzo-miso-dalison-roman/?_kx=Q5bBl1TPDDgCmrgj-H_0dYC_StB9VudQ4_261Mwiv4Y.TdXXkz"
+title: "Golden soupe champignon, orzo, miso d’Alison Roman"
+lang: fr
+layout: page
 ---
 
-## INGRÉDIENTS
+# Golden soupe champignon, orzo, miso d’Alison Roman
+
+## Ingrédients
 
 4 personnes
 
-– 340 g de champignons : mélange de pleurotes et shiitakés  
-– 150 g d’orzo  
-– 1,4 L d’eau ou de bouillon  
-– 6 gousses d’ail  
-– 1 c. à soupe de miso blanc  
-– ½ c. à café de curcuma moulu  
-– 1 pincée de flocons de piment  
-– 2 c. à café de sauce soja  
-– 30 g de beurre doux
+- 340 g de champignons : mélange de pleurotes et shiitakés
+- 150 g d’orzo
+- 1,4 L d’eau ou de bouillon
+- 6 gousses d’ail
+- 1 c. à soupe de miso blanc
+- ½ c. à café de curcuma moulu
+- 1 pincée de flocons de piment
+- 2 c. à café de sauce soja
+- 30 g de beurre doux
 
-## PRÉPARATION
+## Préparation
 
 ÉTAPE 1
 

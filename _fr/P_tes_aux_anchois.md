@@ -4,6 +4,7 @@ date: 2025-05-28
 lang: fr
 layout: page
 ---
+
 # Pâtes aux anchois
 
 Temps de préparation : 5 min
@@ -16,14 +17,14 @@ Après le marry me chicken, une recette à boulotter solo… Anchois ! Ail ! Pim
 
 Pour 2 personnes
 
--   100 g d’anchois
--   4 gousses d’ail, hachées
--   1 c.à.c de poudre de piment
--   500 g de spaghettis
--   100 g de chapelure
--   25 g de persil, haché
--   le jus d’un citron
--   huile d’olive
+- 100 g d’anchois
+- 4 gousses d’ail, hachées
+- 1 c.à.c de poudre de piment
+- 500 g de spaghettis
+- 100 g de chapelure
+- 25 g de persil, haché
+- le jus d’un citron
+- huile d’olive
 
 ## Préparation
 

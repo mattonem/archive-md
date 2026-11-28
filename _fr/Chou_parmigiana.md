@@ -4,6 +4,7 @@ date: 2025-05-28
 lang: fr
 layout: page
 ---
+
 # Chou parmigiana
 
 Temps de préparation : 5 min
@@ -14,12 +15,12 @@ Temps de cuisson : 45 min
 
 Pour 4 personnes
 
--   1 chou vert moyen
--   200g de croûtons de pain de la veille
--   700g de sauce tomate Provençale Mutti (2 pots environ)
--   200g de mozzarella râpée
--   1 gousse d'ail râpée
--   7 c.à.s d'huile d'olive
+- 1 chou vert moyen
+- 200g de croûtons de pain de la veille
+- 700g de sauce tomate Provençale Mutti (2 pots environ)
+- 200g de mozzarella râpée
+- 1 gousse d'ail râpée
+- 7 c.à.s d'huile d'olive
 
 ## Préparation
 
@@ -30,4 +31,3 @@ Pour 4 personnes
 3.  Sur une autre plaque, déposez vos croûtons de pain. Ajoutez l'ail râpé, arrosez avec les 2 cuillères à soupe d'huile d'olive restantes, salez et poivrez, puis mélangez bien pour enrober uniformément. Placez la plaque sur la grille inférieure du four et faites cuire pendant 5 minutes. Retirez du four, remuez les croûtons, puis remettez au four jusqu'à ce qu'ils soient dorés et croustillants, soit encore 10 minutes.
 4.  Sortez le chou du four, déposez-les dans un plat avec des bords allant au four. Répartissez la sauce tomate Provençale sur le dessus. Saupoudrez de mozzarella, puis remettez au four jusqu'à ce que le fromage soit fondu et doré, 15 minutes max.
 5.  Au moment de servir, parsemez de croûtons, puis arrosez d'un filet d'huile d'olive. Servez immédiatement.
-    

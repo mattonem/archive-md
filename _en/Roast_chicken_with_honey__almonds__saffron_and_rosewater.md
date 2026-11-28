@@ -4,25 +4,26 @@ date: 2025-05-28
 lang: en
 layout: page
 ---
+
 # Roast chicken with honey, almonds, saffron and rosewater
 
 ## Ingredients
 
 Serves 4
 
-* 1 chicken, divided or quartered (or 2 breast and 2 leg pieces, skin on)
-* 1 white onion, sliced lengthwise
-* 2 cloves garlic, crushed
-* 8 tbsp olive oil, plus extra for drizzling
-* 1 tsp saffron strands
-* 1 tsp ground ginger
-* 1 tsp ground cinnamon
-* 2 tsp Maldon sea salt
-* 1 tsp freshly ground black pepper
-* Juice of 1 lemon
-* 2 tsp rosewater
-* 5 tbsp honey
-* 100g flaked almonds
+- 1 chicken, divided or quartered (or 2 breast and 2 leg pieces, skin on)
+- 1 white onion, sliced lengthwise
+- 2 cloves garlic, crushed
+- 8 tbsp olive oil, plus extra for drizzling
+- 1 tsp saffron strands
+- 1 tsp ground ginger
+- 1 tsp ground cinnamon
+- 2 tsp Maldon sea salt
+- 1 tsp freshly ground black pepper
+- Juice of 1 lemon
+- 2 tsp rosewater
+- 5 tbsp honey
+- 100g flaked almonds
 
 ## Instructions
 

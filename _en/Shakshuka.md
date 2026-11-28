@@ -4,26 +4,28 @@ date: 2025-05-28
 lang: en
 layout: page
 ---
+
 # Shakshuka
 
 ## Ingredients
+
 Serves 4
 
-* ½ tsp cumin seeds
-* 90ml/3 fl.oz light olive oil or vegetable oil
-* 2 large onions, sliced
-* 2 red and 2 yellow peppers, cut into 2cm strips
-* 4 tsp muscovado sugar
-* 2 bay leaves
-* 6 thyme sprigs, leaves picked and chopped
-* 2 tbsp chopped parsley
-* 2 tbsp chopped coriander, plus extra to garnish
-* 6 ripe tomatoes, roughly chopped
-* ½ tsp saffron threads
-* Pinch of cayenne pepper
-* Up to 250ml/9 fl.oz water
-* 8 free-range eggs
-* Salt and black pepper
+- ½ tsp cumin seeds
+- 90ml/3 fl.oz light olive oil or vegetable oil
+- 2 large onions, sliced
+- 2 red and 2 yellow peppers, cut into 2cm strips
+- 4 tsp muscovado sugar
+- 2 bay leaves
+- 6 thyme sprigs, leaves picked and chopped
+- 2 tbsp chopped parsley
+- 2 tbsp chopped coriander, plus extra to garnish
+- 6 ripe tomatoes, roughly chopped
+- ½ tsp saffron threads
+- Pinch of cayenne pepper
+- Up to 250ml/9 fl.oz water
+- 8 free-range eggs
+- Salt and black pepper
 
 ## Instructions
 

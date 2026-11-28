@@ -4,21 +4,22 @@ date: 2025-05-28
 lang: en
 layout: page
 ---
+
 # Salmon in banana leaves
 
 ## Ingredients
 
-* 6 pin-boned, skinless salmon fillets, 150-175g each, centre cut
-* 6 banana leaves, each about 30cm square
-* 2 spring onions
+- 6 pin-boned, skinless salmon fillets, 150-175g each, centre cut
+- 6 banana leaves, each about 30cm square
+- 2 spring onions
 
 ### Marinade
 
-* 80ml sesame oil
-* 1 small red chilli, seeded and finely chopped
-* 1 tbsp soy sauce
-* 1 tbsp lime juice
-* 1 tsp grated ginger
+- 80ml sesame oil
+- 1 small red chilli, seeded and finely chopped
+- 1 tbsp soy sauce
+- 1 tbsp lime juice
+- 1 tsp grated ginger
 
 ## Instructions
 

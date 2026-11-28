@@ -4,23 +4,26 @@ date: 2025-05-28
 lang: en
 layout: page
 ---
+
 # Cumin-roasted carrots with honey-lemon dressing & goat's cheese
 
 ## Ingredients
+
 Serves 4-6
 
-* 750g carrots, cut diagonally into 2.5cm thick slices
-* Olive oil
-* ½ heaped tbsp cumin seeds
-* Sea salt
-* Freshly ground black pepper
-* Juice of 1 lemon
-* 3 tbsp clear honey
-* 100g soft goat's cheese
-* 1 bunch dill, leaves picked and roughly chopped
-* Good sprinkling of nigella seeds
+- 750g carrots, cut diagonally into 2.5cm thick slices
+- Olive oil
+- ½ heaped tbsp cumin seeds
+- Sea salt
+- Freshly ground black pepper
+- Juice of 1 lemon
+- 3 tbsp clear honey
+- 100g soft goat's cheese
+- 1 bunch dill, leaves picked and roughly chopped
+- Good sprinkling of nigella seeds
 
 ## Instructions
+
 1. Preheat oven to 200°C/400°F/Gas 6.
 2. Line a large baking sheet with parchment paper.
 3. Place the carrot pieces on the baking sheet and drizzle with olive oil.

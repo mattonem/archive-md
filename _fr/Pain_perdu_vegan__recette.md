@@ -4,18 +4,19 @@ date: 2025-05-28
 lang: fr
 layout: page
 ---
+
 # Pain perdu vegan, recette
 
-## Les ingrédients
+## Ingrédients
 
--   ½ baguette coupée en tranches de 2 cm environ
--   250 ml de lait de soja adouci ou aromatisé à la vanille
--   1 c. à café d’arôme liquide de fleur d’oranger ou de vanille
--   1 c. à café de cannelle en poudre (optionnel)
--   2 c. à soupe de maïzena
--   1 c. à soupe de sucre en poudre
--   1 c. à soupe de margarine végétale
--   1 c. à soupe de sucre pour saupoudrer à la fin
+- ½ baguette coupée en tranches de 2 cm environ
+- 250 ml de lait de soja adouci ou aromatisé à la vanille
+- 1 c. à café d’arôme liquide de fleur d’oranger ou de vanille
+- 1 c. à café de cannelle en poudre (optionnel)
+- 2 c. à soupe de maïzena
+- 1 c. à soupe de sucre en poudre
+- 1 c. à soupe de margarine végétale
+- 1 c. à soupe de sucre pour saupoudrer à la fin
 
 ## Préparation
 

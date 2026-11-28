@@ -4,6 +4,7 @@ date: 2025-05-28
 lang: fr
 layout: page
 ---
+
 # Wings de chou-fleur
 
 Temps de préparation : 60 min
@@ -14,15 +15,15 @@ Temps de cuisson : 45 min
 
 Pour 5 personnes
 
--   1 chou fleur
--   100 g de chapelure
--   200 g de farine
--   250 ml de sauce barbecue
--   180 ml de lait
--   60 ml d’eau
--   1 c-à-s d’huile d’olive
--   2 c-à-c d’ail semoule
--   4 c-à-c de paprika
+- 1 chou fleur
+- 100 g de chapelure
+- 200 g de farine
+- 250 ml de sauce barbecue
+- 180 ml de lait
+- 60 ml d’eau
+- 1 c-à-s d’huile d’olive
+- 2 c-à-c d’ail semoule
+- 4 c-à-c de paprika
 
 ## Préparation
 
