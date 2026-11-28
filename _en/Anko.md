@@ -5,7 +5,7 @@ lang: en
 layout: page
 ---
 
-# Yokan
+# Anko
 
 ## Ingredients
 
