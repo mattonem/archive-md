@@ -9,7 +9,7 @@ layout: page
 
 ## Ingredients
 
-- 100 grams of adzuki beans
+- 100 grams of azuki beans
 - 100 grams of sugar
 - 1 pinch of salt
 
